@@ -13,6 +13,7 @@ out
 *.iml
 .idea/*
 !.idea/scopes
+.cache
 
 # gradle
 build
@@ -21,3 +22,4 @@ build
 # other
 eclipse
 run
+runs
